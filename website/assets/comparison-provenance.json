@@ -1,0 +1,12 @@
+{
+  "measurement": "PEoC_IHP_S542_RON_Benchmark.zip / sample_excerpt_processed.csv",
+  "measurement_sha256": "0e76b82a75f119e547305e0457013a38038cf6354512891d3d83f7c791f7c9e7",
+  "simulation": "SA-008 rc3 session; NG1 141.537294 ohm, historical",
+  "method": "linear interpolation of measured current at VDS=0.1 V, between VGS=1.134 and 1.350 V; R=0.1/I",
+  "estimated_I_A": 0.0006906,
+  "estimated_R_ohm": 144.80162177816393,
+  "simulated_R_ohm": 141.537294,
+  "relative_discrepancy_percent": -2.2543447636000105,
+  "limitations": "Different GDS/access plane; nominal dimensions matched; not silicon validation; no new solver run",
+  "diagrams": "ic-stack.svg, fingers.svg and crowding.svg are original conceptual diagrams, not solver outputs"
+}

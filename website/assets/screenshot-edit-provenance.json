@@ -1,0 +1,55 @@
+{
+  "manual/00_fresh_launch_dialog.png": {
+    "crop": [
+      0,
+      0,
+      1486,
+      823
+    ],
+    "redactions": [],
+    "source_sha256": "0450b30cd3e3ee0cd52651d96c738d4a2249751afad3636265ee25d9174ab371",
+    "sha256": "1be9f5ba0d1f6989c54e0e883ca0e4ef8db36abf132b45b013f2a8ce1f1da242"
+  },
+  "manual/12_optimiser_unsupported.png": {
+    "crop": [
+      0,
+      0,
+      981,
+      112
+    ],
+    "redactions": [
+      [
+        176,
+        61,
+        950,
+        78
+      ]
+    ],
+    "source_sha256": "1ce8afde849f66f510eb73bb6155f5f73013cbae467ec2478d305f7c3085368b",
+    "sha256": "be7d55d3b0f9d5550ab45f111a35152e72536798cf3517a6d4235a4d6773e870"
+  },
+  "demo/13_optimiser_validated.png": {
+    "crop": [
+      0,
+      0,
+      1040,
+      490
+    ],
+    "redactions": [
+      [
+        174,
+        58,
+        1015,
+        76
+      ],
+      [
+        174,
+        334,
+        1000,
+        351
+      ]
+    ],
+    "source_sha256": "0448b207536c301d22f40dadbbb8f998a7565047641c182703b0035baf521d2d",
+    "sha256": "b25509e0036b50a9e567f107e4db22a572ef86958b804cd44564e94a47d0bcab"
+  }
+}

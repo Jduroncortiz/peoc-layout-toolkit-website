@@ -1,0 +1,920 @@
+[
+  {
+    "file": "equations/eq-01.svg",
+    "latex": "R_{\\mathrm{strip}}=R_s\\frac{L}{W},\\qquad G_s=\\frac{1}{R_s}",
+    "accessible_text": "Strip resistance equals sheet resistance times length divided by width; sheet conductance equals inverse sheet resistance.",
+    "style": "display",
+    "width_pt": 128.326,
+    "height_pt": 23.868,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-02.svg",
+    "latex": "\\mathbf{K}=-\\frac{1}{R_s}\\nabla V,\\qquad\\nabla\\cdot\\mathbf{K}=0",
+    "accessible_text": "Sheet current vector equals minus voltage gradient divided by sheet resistance; divergence is zero in source-free metal.",
+    "style": "display",
+    "width_pt": 127.981,
+    "height_pt": 23.481,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-03.svg",
+    "latex": "G^{(e)}_{ij}=\\int_{\\Omega_e}\\frac{1}{R_s}\\nabla N_i\\cdot\\nabla N_j\\,\\mathrm{d}A",
+    "accessible_text": "Element conductance matrix entry is the integral over the element of inverse sheet resistance times the dot product of basis-function gradients.",
+    "style": "display",
+    "width_pt": 127.07,
+    "height_pt": 25.626,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-04.svg",
+    "latex": "S=G_{pp}-G_{pi}G_{ii}^{-1}G_{ip}",
+    "accessible_text": "Schur complement of internal nodes.",
+    "style": "display",
+    "width_pt": 99.724,
+    "height_pt": 13.599,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-05.svg",
+    "latex": "R_{\\mathrm{DS(on)}}=\\frac{V_D-V_S}{I_D}",
+    "accessible_text": "Static external drain-source on-resistance.",
+    "style": "display",
+    "width_pt": 87.524,
+    "height_pt": 23.868,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-06.svg",
+    "latex": "p_{\\mathrm{sheet}}=R_s|\\mathbf{K}|^2,\\qquad P_{\\mathrm{via}}=I_{\\mathrm{via}}^2R_{\\mathrm{via}}",
+    "accessible_text": "Sheet power density in watts per square micrometre; via power in watts.",
+    "style": "display",
+    "width_pt": 158.056,
+    "height_pt": 13.091,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-07.svg",
+    "latex": "I_C=\\int_C\\mathbf{K}\\cdot\\mathbf{n}\\,\\mathrm{d}l",
+    "accessible_text": "Signed current crossing a line equals the integral of the normal sheet-current component.",
+    "style": "display",
+    "width_pt": 73.156,
+    "height_pt": 24.63,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-08.svg",
+    "latex": "P[w]=R_s\\int_0^L\\frac{I(x)^2}{w(x)}\\,\\mathrm{d}x",
+    "accessible_text": "Bus Joule-loss functional.",
+    "style": "display",
+    "width_pt": 105.415,
+    "height_pt": 27.18,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-09.svg",
+    "latex": "\\int_0^Lw(x)\\,\\mathrm{d}x=A",
+    "accessible_text": "Fixed metal area constraint.",
+    "style": "display",
+    "width_pt": 74.067,
+    "height_pt": 26.933,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-10.svg",
+    "latex": "|I_D|\\leq I_{\\mathrm{cap}}=K_{\\mathrm{lim}}(w_{\\mathrm{lead,max}}+h_{\\mathrm{max}})",
+    "accessible_text": "Necessary condition for satisfying the two mandatory cuts, with width-normalised current limit.",
+    "style": "display",
+    "width_pt": 162.24,
+    "height_pt": 12.315,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-11.svg",
+    "latex": "P_{\\mathrm{cond}}\\approx D I_{\\mathrm{on}}^2R_{\\mathrm{DS(on)}}",
+    "accessible_text": "Conduction power for constant on-state current and duty ratio D.",
+    "style": "display",
+    "width_pt": 93.317,
+    "height_pt": 14.143,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-12.svg",
+    "latex": "I_D\\approx\\mu_n C_{\\mathrm{ox}}\\frac{W}{L}\\left[(V_{GS}-V_{TH})V_{DS}-\\frac{V_{DS}^2}{2}\\right]",
+    "accessible_text": "Long-channel triode approximation, not the production PSP equation.",
+    "style": "display",
+    "width_pt": 187.277,
+    "height_pt": 26.307,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-13.svg",
+    "latex": "R_{\\mathrm{DC}}=\\frac{V_{DS}}{I_D},\\qquad r_d=\\left.\\frac{\\partial V_{DS}}{\\partial I_D}\\right|_{V_{GS},V_{BS},T}",
+    "accessible_text": "Static resistance and differential resistance at fixed gate/body bias and temperature.",
+    "style": "display",
+    "width_pt": 174.713,
+    "height_pt": 27.757,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-14.svg",
+    "latex": "W_{\\mathrm{tot}}=NW_f,\\qquad R_{\\mathrm{ideal}}=\\frac{R_f}{N}",
+    "accessible_text": "Ideal parallel identical fingers with equal local operating point.",
+    "style": "display",
+    "width_pt": 136.29,
+    "height_pt": 22.374,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-15.svg",
+    "latex": "R=\\rho\\frac{L}{Wt}=R_s\\frac{L}{W},\\qquad R_s=\\frac{\\rho}{t}",
+    "accessible_text": "Bulk resistance reduced to a sheet model.",
+    "style": "display",
+    "width_pt": 140.141,
+    "height_pt": 22.374,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-16.svg",
+    "latex": "\\mathbf{E}=-\\nabla V,\\qquad\\mathbf{J}=\\sigma\\mathbf{E},\\qquad\\mathbf{K}\\approx t\\mathbf{J}",
+    "accessible_text": "Electric field, volume-current density and thickness-integrated sheet current.",
+    "style": "display",
+    "width_pt": 158.492,
+    "height_pt": 10.765,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-17.svg",
+    "latex": "V_h(x,y)=\\sum_i N_i(x,y)V_i,\\qquad G\\mathbf{v}=\\mathbf{i}",
+    "accessible_text": "Piecewise-linear finite-element interpolation and assembled nodal equation.",
+    "style": "display",
+    "width_pt": 163.834,
+    "height_pt": 25.204,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-18.svg",
+    "latex": "U=\\frac{|I_{\\mathrm{section}}|}{I_{\\mathrm{limit}}(w)},\\qquad U_{\\mathrm{via}}=\\frac{|I_{\\mathrm{via}}|}{I_{\\mathrm{limit,cut}}}",
+    "accessible_text": "Width-dependent metal utilisation and individual via utilisation.",
+    "style": "display",
+    "width_pt": 154.471,
+    "height_pt": 25.889,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-19.svg",
+    "latex": "I_{\\mathrm{est}}=I_a+\\frac{V_{GS}-V_a}{V_b-V_a}(I_b-I_a)",
+    "accessible_text": "Linear interpolation of measured drain current at fixed drain voltage.",
+    "style": "display",
+    "width_pt": 131.83,
+    "height_pt": 23.868,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-20.svg",
+    "latex": "\\delta_R=100\\frac{R_{\\mathrm{sim}}-R_{\\mathrm{est}}}{R_{\\mathrm{est}}}\\%",
+    "accessible_text": "Signed relative discrepancy with the interpolated estimate as reference.",
+    "style": "display",
+    "width_pt": 101.947,
+    "height_pt": 23.868,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-21.svg",
+    "latex": "\\nabla\\cdot\\left(\\frac{1}{R_s}\\nabla V\\right)=0",
+    "accessible_text": "Steady sheet conduction equation in a source-free region.",
+    "style": "display",
+    "width_pt": 80.964,
+    "height_pt": 25.903,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-22.svg",
+    "latex": "\\mathbf{F}(\\mathbf{v})=G\\mathbf{v}+\\mathbf{i}_{\\mathrm{PSP}}(\\mathbf{v})-\\mathbf{i}_{\\mathrm{ext}}=\\mathbf{0}",
+    "accessible_text": "Nonlinear KCL residual at free nodes; compact-model currents mapped into the network.",
+    "style": "display",
+    "width_pt": 141.111,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-23.svg",
+    "latex": "P_{\\mathrm{tot}}=V_{DS}I_D+V_{GS}I_G+V_{BS}I_B",
+    "accessible_text": "Total terminal power, source at zero volts and terminal currents positive into the network.",
+    "style": "display",
+    "width_pt": 144.683,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-24.svg",
+    "latex": "R_{\\mathrm{DS(on)}}=\\frac{\\sum_k P_k}{I_D^2}-\\frac{V_{GS}I_G+V_{BS}I_B}{I_D^2}",
+    "accessible_text": "Resistance identity including gate and body power; valid for nonzero drain current.",
+    "style": "display",
+    "width_pt": 163.891,
+    "height_pt": 26.101,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-25.svg",
+    "latex": "P[w]\\geq\\frac{R_s}{A}\\left(\\int_0^L|I(x)|\\,\\mathrm{d}x\\right)^2",
+    "accessible_text": "Lower bound for prescribed current distribution and fixed metal area.",
+    "style": "display",
+    "width_pt": 126.724,
+    "height_pt": 33.912,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-26.svg",
+    "latex": "w^*(x)=\\frac{A|I(x)|}{\\int_0^L|I(s)|\\,\\mathrm{d}s}",
+    "accessible_text": "Unconstrained optimum width proportional to current magnitude.",
+    "style": "display",
+    "width_pt": 92.336,
+    "height_pt": 28.979,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-27.svg",
+    "latex": "R_{\\mathrm{ext}}\\approx R_{\\mathrm{channel}}+R_{\\mathrm{access}}+R_{\\mathrm{metal}}+R_{\\mathrm{via}}",
+    "accessible_text": "R_{\\mathrm{ext}}\\approx R_{\\mathrm{channel}}+R_{\\mathrm{access}}+R_{\\mathrm{metal}}+R_{\\mathrm{via}}",
+    "style": "display",
+    "width_pt": 180.008,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-28.svg",
+    "latex": "V|_{\\Gamma_A}=V_A,\\quad V|_{\\Gamma_B}=V_B,\\quad \\mathbf K\\cdot\\mathbf n|_{\\Gamma_{\\mathrm{ins}}}=0",
+    "accessible_text": "V|_{\\Gamma_A}=V_A,\\quad V|_{\\Gamma_B}=V_B,\\quad \\mathbf K\\cdot\\mathbf n|_{\\Gamma_{\\mathrm{ins}}}=0",
+    "style": "display",
+    "width_pt": 184.27,
+    "height_pt": 11.961,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-29.svg",
+    "latex": "\\mathbf J_F(\\mathbf v_k)\\,\\Delta\\mathbf v=-\\mathbf F(\\mathbf v_k),\\qquad \\mathbf v_{k+1}=\\mathbf v_k+\\alpha_k\\Delta\\mathbf v",
+    "accessible_text": "\\mathbf J_F(\\mathbf v_k)\\,\\Delta\\mathbf v=-\\mathbf F(\\mathbf v_k),\\qquad \\mathbf v_{k+1}=\\mathbf v_k+\\alpha_k\\Delta\\mathbf v",
+    "style": "display",
+    "width_pt": 203.922,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-30.svg",
+    "latex": "V_o\\approx D V_{\\mathrm{in}},\\qquad P_{\\mathrm{cond}}=\\frac{1}{T_s}\\int_0^{T_s}i^2(t)R_{\\mathrm{on}}(t)\\,\\mathrm dt",
+    "accessible_text": "V_o\\approx D V_{\\mathrm{in}},\\qquad P_{\\mathrm{cond}}=\\frac{1}{T_s}\\int_0^{T_s}i^2(t)R_{\\mathrm{on}}(t)\\,\\mathrm dt",
+    "style": "display",
+    "width_pt": 200.469,
+    "height_pt": 26.933,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-31.svg",
+    "latex": "P_{\\mathrm{gate}}\\approx Q_g V_{\\mathrm{drive}} f_s,\\qquad P_{\\mathrm{overlap}}\\approx\\tfrac12 V I(t_r+t_f)f_s",
+    "accessible_text": "P_{\\mathrm{gate}}\\approx Q_g V_{\\mathrm{drive}} f_s,\\qquad P_{\\mathrm{overlap}}\\approx\\tfrac12 V I(t_r+t_f)f_s",
+    "style": "display",
+    "width_pt": 216.931,
+    "height_pt": 13.845,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-32.svg",
+    "latex": "I_{\\mathrm{rms}}^2=I_{\\mathrm{avg}}^2+\\frac{\\Delta I_{\\mathrm{pp}}^2}{12}",
+    "accessible_text": "I_{\\mathrm{rms}}^2=I_{\\mathrm{avg}}^2+\\frac{\\Delta I_{\\mathrm{pp}}^2}{12}",
+    "style": "display",
+    "width_pt": 86.414,
+    "height_pt": 24.64,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-33.svg",
+    "latex": "C_{\\mathrm{ox}}=\\frac{\\varepsilon_{\\mathrm{ox}}}{t_{\\mathrm{ox}}},\\qquad Q_{\\mathrm{inv}}(x)\\approx-C_{\\mathrm{ox}}[V_{GS}-V_{TH}-V(x)]",
+    "accessible_text": "C_{\\mathrm{ox}}=\\frac{\\varepsilon_{\\mathrm{ox}}}{t_{\\mathrm{ox}}},\\qquad Q_{\\mathrm{inv}}(x)\\approx-C_{\\mathrm{ox}}[V_{GS}-V_{TH}-V(x)]",
+    "style": "display",
+    "width_pt": 228.099,
+    "height_pt": 21.35,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-34.svg",
+    "latex": "I_{D,\\mathrm{sat}}\\approx\\frac{1}{2}\\mu_n C_{\\mathrm{ox}}\\frac{W}{L}(V_{GS}-V_{TH})^2",
+    "accessible_text": "I_{D,\\mathrm{sat}}\\approx\\frac{1}{2}\\mu_n C_{\\mathrm{ox}}\\frac{W}{L}(V_{GS}-V_{TH})^2",
+    "style": "display",
+    "width_pt": 148.359,
+    "height_pt": 22.374,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-35.svg",
+    "latex": "R_{\\mathrm{array,ideal}}=\\frac{R_{\\mathrm{cut}}}{N},\\quad I_{\\mathrm{cut,ideal}}=\\frac{I}{N}",
+    "accessible_text": "R_{\\mathrm{array,ideal}}=\\frac{R_{\\mathrm{cut}}}{N},\\quad I_{\\mathrm{cut,ideal}}=\\frac{I}{N}",
+    "style": "display",
+    "width_pt": 155.766,
+    "height_pt": 22.374,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-36.svg",
+    "latex": "\\epsilon_R=\\frac{|R_h-R_{\\mathrm{ref}}|}{|R_{\\mathrm{ref}}|},\\qquad \\epsilon_{\\mathrm{mesh}}=\\frac{|R_h-R_{h/2}|}{|R_{h/2}|}",
+    "accessible_text": "\\epsilon_R=\\frac{|R_h-R_{\\mathrm{ref}}|}{|R_{\\mathrm{ref}}|},\\qquad \\epsilon_{\\mathrm{mesh}}=\\frac{|R_h-R_{h/2}|}{|R_{h/2}|}",
+    "style": "display",
+    "width_pt": 189.861,
+    "height_pt": 27.268,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-37.svg",
+    "latex": "T_j\\approx T_a+P_{\\mathrm{diss}}R_{\\theta JA},\\qquad R(T)\\approx R(T_0)[1+\\alpha(T-T_0)]",
+    "accessible_text": "T_j\\approx T_a+P_{\\mathrm{diss}}R_{\\theta JA},\\qquad R(T)\\approx R(T_0)[1+\\alpha(T-T_0)]",
+    "style": "display",
+    "width_pt": 243.544,
+    "height_pt": 12.315,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-38.svg",
+    "latex": "\\mathrm{MTTF}\\propto J^{-n}\\exp\\!\\left(\\frac{E_a}{k_B T}\\right)",
+    "accessible_text": "\\mathrm{MTTF}\\propto J^{-n}\\exp\\!\\left(\\frac{E_a}{k_B T}\\right)",
+    "style": "display",
+    "width_pt": 116.624,
+    "height_pt": 25.903,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/eq-39.svg",
+    "latex": "V_{AB}=IR,\\qquad P=I^2R",
+    "accessible_text": "V_{AB}=IR,\\qquad P=I^2R",
+    "style": "display",
+    "width_pt": 109.427,
+    "height_pt": 12.537,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-001.svg",
+    "latex": "R_s\\frac{L}{W}",
+    "accessible_text": "RsL/W",
+    "style": "inline",
+    "width_pt": 24.772,
+    "height_pt": 14.116,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-002.svg",
+    "latex": "V_{GS}=1.2\\,\\mathrm V",
+    "accessible_text": "VGS = 1.2 V",
+    "style": "inline",
+    "width_pt": 55.062,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-003.svg",
+    "latex": "R_{s}",
+    "accessible_text": "R_s",
+    "style": "inline",
+    "width_pt": 13.815,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-004.svg",
+    "latex": "R_{\\mathrm{DS(on)}}",
+    "accessible_text": "R_DS(on)",
+    "style": "inline",
+    "width_pt": 35.052,
+    "height_pt": 12.343,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-005.svg",
+    "latex": "V_{GS}",
+    "accessible_text": "V_GS",
+    "style": "inline",
+    "width_pt": 19.778,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-006.svg",
+    "latex": "V_{BS}",
+    "accessible_text": "V_BS",
+    "style": "inline",
+    "width_pt": 19.935,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-007.svg",
+    "latex": "W=5\\,\\mu\\mathrm m",
+    "accessible_text": "W = 5 µm",
+    "style": "inline",
+    "width_pt": 47.016,
+    "height_pt": 10.737,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-008.svg",
+    "latex": "L=0.13\\,\\mu\\mathrm m",
+    "accessible_text": "L = 0.13 µm",
+    "style": "inline",
+    "width_pt": 55.733,
+    "height_pt": 10.737,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-009.svg",
+    "latex": "h=0.15\\,\\mu\\mathrm m",
+    "accessible_text": "h = 0.15 µm",
+    "style": "inline",
+    "width_pt": 54.693,
+    "height_pt": 10.848,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-010.svg",
+    "latex": "h=0.075\\,\\mu\\mathrm m",
+    "accessible_text": "h = 0.075 µm",
+    "style": "inline",
+    "width_pt": 59.674,
+    "height_pt": 10.848,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-011.svg",
+    "latex": "P_k/I_D^2",
+    "accessible_text": "Pk/ID²",
+    "style": "inline",
+    "width_pt": 29.878,
+    "height_pt": 12.846,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-012.svg",
+    "latex": "V_{DS}",
+    "accessible_text": "V_DS",
+    "style": "inline",
+    "width_pt": 20.304,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-013.svg",
+    "latex": "h=0.1\\,\\mu\\mathrm m",
+    "accessible_text": "h = 0.1 µm",
+    "style": "inline",
+    "width_pt": 49.712,
+    "height_pt": 10.848,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-014.svg",
+    "latex": "I=1\\,\\mathrm{mA}",
+    "accessible_text": "I = 1 mA",
+    "style": "inline",
+    "width_pt": 42.853,
+    "height_pt": 8.8,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-015.svg",
+    "latex": "|\\mathbf K|",
+    "accessible_text": "|K|",
+    "style": "inline",
+    "width_pt": 16.508,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-016.svg",
+    "latex": "V/I",
+    "accessible_text": "V/I",
+    "style": "inline",
+    "width_pt": 19.054,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-017.svg",
+    "latex": "p_J=\\mathbf K\\cdot\\mathbf E=R_s|\\mathbf K|^2",
+    "accessible_text": "pJ = K·E = Rs|K|²",
+    "style": "inline",
+    "width_pt": 93.645,
+    "height_pt": 12.593,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-018.svg",
+    "latex": "I_{\\mathrm{via}}=\\frac{V_1-V_2}{R_{\\mathrm{via}}}",
+    "accessible_text": "I = (V1 − V2)/Rvia",
+    "style": "inline",
+    "width_pt": 56.369,
+    "height_pt": 15.274,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-019.svg",
+    "latex": "R_s=\\frac{\\rho}{t}",
+    "accessible_text": "Rs = ρ/t",
+    "style": "inline",
+    "width_pt": 33.623,
+    "height_pt": 12.875,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-020.svg",
+    "latex": "R_s\\;(\\Omega/\\square)",
+    "accessible_text": "Rs (Ω/□)",
+    "style": "inline",
+    "width_pt": 44.257,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-021.svg",
+    "latex": "\\frac{\\mathrm d V_{DS}}{\\mathrm d I_D}",
+    "accessible_text": "dVDS/dID",
+    "style": "inline",
+    "width_pt": 24.206,
+    "height_pt": 15.363,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-022.svg",
+    "latex": "\\sum_k V_k I_k",
+    "accessible_text": "Σ VkIk",
+    "style": "inline",
+    "width_pt": 39.065,
+    "height_pt": 12.453,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-023.svg",
+    "latex": "U=\\frac{|I|}{I_{\\mathrm{limit}}}",
+    "accessible_text": "U = |I|/Ilimit",
+    "style": "inline",
+    "width_pt": 43.768,
+    "height_pt": 16.547,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-024.svg",
+    "latex": "\\frac{R_s I_t^2 L^2}{3A}",
+    "accessible_text": "RsIt²L²/(3A)",
+    "style": "inline",
+    "width_pt": 31.537,
+    "height_pt": 16.726,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-025.svg",
+    "latex": "\\frac{R_s I_t^2 L^2}{4A}",
+    "accessible_text": "RsIt²L²/(4A)",
+    "style": "inline",
+    "width_pt": 31.537,
+    "height_pt": 16.726,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-026.svg",
+    "latex": "I(x)=I_t x/L",
+    "accessible_text": "I(x) = Itx/L",
+    "style": "inline",
+    "width_pt": 59.222,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-027.svg",
+    "latex": "I_D=I_{C_1}+I_{C_2}",
+    "accessible_text": "ID = IC1 + IC2",
+    "style": "inline",
+    "width_pt": 68.019,
+    "height_pt": 11.291,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-028.svg",
+    "latex": "0\\leq V_{DS}<V_{GS}-V_{TH}",
+    "accessible_text": "0 ≤ VDS < VGS − VTH",
+    "style": "inline",
+    "width_pt": 100.96,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-029.svg",
+    "latex": "N_{i}",
+    "accessible_text": "N_i",
+    "style": "inline",
+    "width_pt": 13.314,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-030.svg",
+    "latex": "I_{D}",
+    "accessible_text": "I_D",
+    "style": "inline",
+    "width_pt": 13.599,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-031.svg",
+    "latex": "P_{k}",
+    "accessible_text": "P_k",
+    "style": "inline",
+    "width_pt": 13.29,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-032.svg",
+    "latex": "K_{lim}",
+    "accessible_text": "K_lim",
+    "style": "inline",
+    "width_pt": 23.4,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-033.svg",
+    "latex": "\\mu_{n}",
+    "accessible_text": "μ_n",
+    "style": "inline",
+    "width_pt": 13.418,
+    "height_pt": 8.219,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-034.svg",
+    "latex": "C_{\\mathrm{ox}}",
+    "accessible_text": "C_ox",
+    "style": "inline",
+    "width_pt": 17.554,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-035.svg",
+    "latex": "V_{TH}",
+    "accessible_text": "V_TH",
+    "style": "inline",
+    "width_pt": 21.138,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-036.svg",
+    "latex": "\\mathbf J=\\frac{\\mathbf K}{t}",
+    "accessible_text": "J = K/t",
+    "style": "inline",
+    "width_pt": 30.587,
+    "height_pt": 14.135,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-037.svg",
+    "latex": "g\\begin{bmatrix}1&-1\\\\-1&1\\end{bmatrix}",
+    "accessible_text": "g[1, −1; −1, 1]",
+    "style": "inline",
+    "width_pt": 54.701,
+    "height_pt": 25.903,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-038.svg",
+    "latex": "g=1/R",
+    "accessible_text": "g = 1/R",
+    "style": "inline",
+    "width_pt": 37.989,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-039.svg",
+    "latex": "R=\\frac{\\Delta V}{I}",
+    "accessible_text": "R = ΔV/I",
+    "style": "inline",
+    "width_pt": 38.274,
+    "height_pt": 14.116,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-040.svg",
+    "latex": "|\\mathbf J|",
+    "accessible_text": "|J|",
+    "style": "inline",
+    "width_pt": 13.45,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-041.svg",
+    "latex": "\\frac{\\rho L}{Wt}",
+    "accessible_text": "ρL/(Wt)",
+    "style": "inline",
+    "width_pt": 15.958,
+    "height_pt": 14.638,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-042.svg",
+    "latex": "L/W",
+    "accessible_text": "L/W",
+    "style": "inline",
+    "width_pt": 24.547,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-043.svg",
+    "latex": "\\Omega/\\square",
+    "accessible_text": "Ω/□",
+    "style": "inline",
+    "width_pt": 21.918,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-044.svg",
+    "latex": "|\\mathbf K|=|I|/W",
+    "accessible_text": "|K| = |I|/W",
+    "style": "inline",
+    "width_pt": 56.261,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-045.svg",
+    "latex": "|\\mathbf J|=|I|/(Wt)",
+    "accessible_text": "|J| = |I|/(Wt)",
+    "style": "inline",
+    "width_pt": 64.55,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-046.svg",
+    "latex": "V_{DS}=0.1\\,\\mathrm V",
+    "accessible_text": "VDS = 0.1 V",
+    "style": "inline",
+    "width_pt": 55.588,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-extra-001.svg",
+    "latex": "V_{GS}=1.2\\,\\mathrm{V}",
+    "accessible_text": "V_GS = 1.2 V",
+    "style": "inline",
+    "width_pt": 55.062,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-extra-002.svg",
+    "latex": "V_{BS}=0",
+    "accessible_text": "V_BS = 0 ",
+    "style": "inline",
+    "width_pt": 38.199,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-extra-003.svg",
+    "latex": "1.9 \\times  10^{-12}",
+    "accessible_text": "1.9 × 10⁻¹²",
+    "style": "inline",
+    "width_pt": 51.529,
+    "height_pt": 10.932,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-extra-004.svg",
+    "latex": "1.7 \\times  10^{-13}",
+    "accessible_text": "1.7 × 10⁻¹³",
+    "style": "inline",
+    "width_pt": 51.529,
+    "height_pt": 10.932,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-extra-005.svg",
+    "latex": "\\approx  1.0 \\times  10^{-11}",
+    "accessible_text": "≈ 1.0 × 10⁻¹¹",
+    "style": "inline",
+    "width_pt": 62.045,
+    "height_pt": 10.932,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-extra-006.svg",
+    "latex": "\\leq 1.5 \\times  10^{-14}",
+    "accessible_text": "≤1.5 × 10⁻¹⁴",
+    "style": "inline",
+    "width_pt": 62.045,
+    "height_pt": 11.457,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-extra-007.svg",
+    "latex": "\\leq 7.0 \\times  10^{-10}",
+    "accessible_text": "≤7.0 × 10⁻¹⁰",
+    "style": "inline",
+    "width_pt": 62.045,
+    "height_pt": 11.457,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/inline-extra-008.svg",
+    "latex": "V_{DS}=0.1\\,\\mathrm{V}",
+    "accessible_text": "V_DS = 0.1 V",
+    "style": "inline",
+    "width_pt": 55.588,
+    "height_pt": 10.295,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v5-01.svg",
+    "latex": "\\text{Buck: }\\;V_o=D V_i,\\qquad\\text{Boost: }\\;V_o=\\frac{V_i}{1-D}",
+    "accessible_text": "Ideal continuous-conduction buck and boost voltage conversion ratios.",
+    "style": "display",
+    "width_pt": 186.15,
+    "height_pt": 23.204,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v5-02.svg",
+    "latex": "I_{\\mathrm{HS,rms}}^2=D\\left(I_o^2+\\frac{\\Delta I_L^2}{12}\\right),\\qquad P_{\\mathrm{HS,cond}}\\approx R_{\\mathrm{on}} I_{\\mathrm{HS,rms}}^2",
+    "accessible_text": "High-side switch RMS current squared and approximate conduction loss for a CCM buck.",
+    "style": "display",
+    "width_pt": 235.237,
+    "height_pt": 26.307,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v5-03.svg",
+    "latex": "f_{r1}=\\frac{1}{2\\pi\\sqrt{L_s C_r}},\\qquad f_{r2}=\\frac{1}{2\\pi\\sqrt{(L_s+L_p) C_r}}",
+    "accessible_text": "Ideal main and lower LLC resonance frequencies.",
+    "style": "display",
+    "width_pt": 200.968,
+    "height_pt": 26.41,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v5-04.svg",
+    "latex": "Q_{\\mathrm{tr}}=\\int_{0}^{V_{\\mathrm{bus}}}C_{\\mathrm{node}}(v)\\,\\mathrm{d}v,\\qquad t_{\\mathrm{tr}}\\approx\\frac{Q_{\\mathrm{tr}}}{|I_{\\mathrm{comm}}|}",
+    "accessible_text": "Charge and approximate transition time for a capacitive commutation.",
+    "style": "display",
+    "width_pt": 188.235,
+    "height_pt": 27.18,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v5-05.svg",
+    "latex": "i_{C_{gd}}=C_{gd}\\frac{\\mathrm{d}v_{gd}}{\\mathrm{d}t},\\qquad v_L=L\\frac{\\mathrm{d}i}{\\mathrm{d}t}",
+    "accessible_text": "Capacitive displacement current and inductive voltage for lumped constant parameters.",
+    "style": "display",
+    "width_pt": 136.945,
+    "height_pt": 22.485,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v5-06.svg",
+    "latex": "\\Delta T=P_{\\mathrm{loss}}R_{\\theta},\\qquad R_{\\mathrm{metal}}(T)\\approx R_{\\mathrm{metal}}(T_0)[1+\\alpha(T-T_0)]",
+    "accessible_text": "Lumped temperature rise and a first-order metal temperature coefficient.",
+    "style": "display",
+    "width_pt": 254.425,
+    "height_pt": 11.955,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v5-07.svg",
+    "latex": "R_{\\mathrm{est}}=R_s\\frac{L_{\\mathrm{free}}}{W}",
+    "accessible_text": "Hand estimate for the free length between ideal full-width terminal footprints.",
+    "style": "display",
+    "width_pt": 67.31,
+    "height_pt": 22.374,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v6-taper-loss.svg",
+    "latex": "P_{\\rm uniform}=\\frac{R_s I_0^2 L^2}{3A},\\qquad P_{\\rm taper}=\\frac{R_s I_0^2 L^2}{4A}",
+    "accessible_text": "Uniform and optimal taper bus loss for uniform current injection",
+    "style": "display",
+    "width_pt": 184.39199829101562,
+    "height_pt": 25.667999267578125,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  },
+  {
+    "file": "equations/v6-taper-gain.svg",
+    "latex": "1-\\frac{P_{\\rm taper}}{P_{\\rm uniform}}=1-\\frac34=25\\%",
+    "accessible_text": "Ideal bus-only loss reduction of 25 percent",
+    "style": "display",
+    "width_pt": 126.94499969482422,
+    "height_pt": 25.861000061035156,
+    "renderer": "pdfLaTeX (Computer Modern) + pdftocairo"
+  }
+]

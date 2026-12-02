@@ -1,0 +1,179 @@
+[
+  {
+    "file": "manual/00_fresh_launch_dialog.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/screenshots/raw/00_fresh_launch_dialog.png",
+    "source_sha256": "0450b30cd3e3ee0cd52651d96c738d4a2249751afad3636265ee25d9174ab371",
+    "sha256": "1be9f5ba0d1f6989c54e0e883ca0e4ef8db36abf132b45b013f2a8ce1f1da242",
+    "crop": [
+      0,
+      0,
+      1486,
+      823
+    ],
+    "revision": "Historical SA-008 scientific-consolidation/handover capture",
+    "caption": "First launch: verify that the extractor dialog opens before attempting a solve.",
+    "redactions": []
+  },
+  {
+    "file": "manual/13_layout_check_ambiguous.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/screenshots/raw/13_layout_check_ambiguous.png",
+    "source_sha256": "72804ca3fd5fd49ef103382ec551493e2b2080646b3d3920276b3078ecd13c20",
+    "sha256": "72804ca3fd5fd49ef103382ec551493e2b2080646b3d3920276b3078ecd13c20",
+    "crop": null,
+    "revision": "Historical SA-008 scientific-consolidation/handover capture",
+    "caption": "An unresolved marker overlaps two conductive layers; the orange check is not a solver error."
+  },
+  {
+    "file": "manual/14_layout_check_resolved.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/screenshots/raw/14_layout_check_resolved.png",
+    "source_sha256": "73ba5e96d1d5cad2b0dd91949282ca8da98e117bc40d4b77d8b651433f15503f",
+    "sha256": "73ba5e96d1d5cad2b0dd91949282ca8da98e117bc40d4b77d8b651433f15503f",
+    "crop": null,
+    "revision": "Historical SA-008 scientific-consolidation/handover capture",
+    "caption": "Resolved example: both intended conductors selected and the resistance result displayed."
+  },
+  {
+    "file": "manual/09_stale_result_invalidated.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/session/09_stale_result_invalidated.png",
+    "source_sha256": "9d1d4c746d947ae9c74c5a2b810f1bc395f167cfaca79af47ce8d3656c9220f9",
+    "sha256": "9d1d4c746d947ae9c74c5a2b810f1bc395f167cfaca79af47ce8d3656c9220f9",
+    "crop": null,
+    "revision": "Historical rc3 scripted session",
+    "caption": "After a geometry change the old solution is invalidated. Re-extract before drawing or opening 2.5D."
+  },
+  {
+    "file": "manual/03_mosfet_invalid_gate_marker.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/screenshots/raw/03_mosfet_invalid_gate_marker.png",
+    "source_sha256": "860bedcf63186bc7243d0b8c37e1a0e125edee6fd015224eff0ba9a6b3a7bd32",
+    "sha256": "860bedcf63186bc7243d0b8c37e1a0e125edee6fd015224eff0ba9a6b3a7bd32",
+    "crop": null,
+    "revision": "Historical SA-008 scientific-consolidation/handover capture",
+    "caption": "Example of a missing or incorrect gate marker. Fix the gate-to-net binding, not the compact model."
+  },
+  {
+    "file": "manual/04_mosfet_result.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/screenshots/raw/04_mosfet_result.png",
+    "source_sha256": "d38c609fdfb86767fd3851577ba592f52a35a5a250c2dfbdabe53e358e91f637",
+    "sha256": "d38c609fdfb86767fd3851577ba592f52a35a5a250c2dfbdabe53e358e91f637",
+    "crop": null,
+    "revision": "Historical SA-008 scientific-consolidation/handover capture",
+    "caption": "Successful nonlinear solve; read the operating conditions and power-loss decomposition."
+  },
+  {
+    "file": "manual/05_field_K_locked_with_rulers.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/screenshots/raw/05_field_K_locked_with_rulers.png",
+    "source_sha256": "1b98eb99c89727498aefe348b613942913b222a999836a1f6cc2f3150db0b5c8",
+    "sha256": "1b98eb99c89727498aefe348b613942913b222a999836a1f6cc2f3150db0b5c8",
+    "crop": null,
+    "revision": "Historical SA-008 scientific-consolidation/handover capture",
+    "caption": "Historical field panel with locked colour range and ruler measurements. Use a complete ruler for the cross-section current; a partial cut has a different estimator."
+  },
+  {
+    "file": "manual/06_layout_restored.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/session/06_layout_restored.png",
+    "source_sha256": "c99f66e284661091d2a711afd5b3c281047d00d21a3357a919ffcc643ba50f94",
+    "sha256": "c99f66e284661091d2a711afd5b3c281047d00d21a3357a919ffcc643ba50f94",
+    "crop": null,
+    "revision": "Historical rc3 scripted session",
+    "caption": "The normal layout display after clearing the analysis overlay."
+  },
+  {
+    "file": "manual/12_optimiser_unsupported.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/screenshots/raw/12_optimiser_unsupported.png",
+    "source_sha256": "1ce8afde849f66f510eb73bb6155f5f73013cbae467ec2478d305f7c3085368b",
+    "sha256": "be7d55d3b0f9d5550ab45f111a35152e72536798cf3517a6d4235a4d6773e870",
+    "crop": [
+      0,
+      0,
+      981,
+      112
+    ],
+    "revision": "Historical SA-008 scientific-consolidation/handover capture",
+    "caption": "Unsupported geometry is refused. Switch to a supported power-switch layout rather than changing the solver parameters.",
+    "redactions": [
+      [
+        176,
+        61,
+        950,
+        78
+      ]
+    ]
+  },
+  {
+    "file": "manual/15_after_close_and_reopen.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/session/15_after_close_and_reopen.png",
+    "source_sha256": "07b1bfe8db2e32348597e7ca6c633253a09c9d586f9a15ba04c8269d7933a74a",
+    "sha256": "07b1bfe8db2e32348597e7ca6c633253a09c9d586f9a15ba04c8269d7933a74a",
+    "crop": null,
+    "revision": "Historical rc3 scripted session",
+    "caption": "Closing and reopening layouts: verify that the active layout and terminal check belong to the newly opened file."
+  },
+  {
+    "file": "demo/layout_PS_NG200_all_layers.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/figures/raw/layout_PS_NG200_all_layers.png",
+    "sha256": "575ddc2afd9e684a3714ec36a03e7613b3e58a0141dba893195bbb7742144159",
+    "revision": "Historical project figure source",
+    "caption": "Actual 200-finger layout before the optimisation discussion."
+  },
+  {
+    "file": "demo/01_dialog_recognised_example.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/session/01_dialog_recognised_example.png",
+    "source_sha256": "7aa1543fc1ec5ee52cd5ef43012d281498362b1ed635ba9942daf68648e28ce0",
+    "sha256": "7aa1543fc1ec5ee52cd5ef43012d281498362b1ed635ba9942daf68648e28ce0",
+    "crop": null,
+    "revision": "Historical rc3 scripted session",
+    "caption": "Before loading settings: the tool recognises the example but the user still needs to confirm the terminal configuration."
+  },
+  {
+    "file": "demo/04_K_map_metal1.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/session/04_K_map_metal1.png",
+    "source_sha256": "62d7cd20cb00ddbdc2386b20cfbeef46a74ad2f2de718f5bc0f56fd5d50b9260",
+    "sha256": "62d7cd20cb00ddbdc2386b20cfbeef46a74ad2f2de718f5bc0f56fd5d50b9260",
+    "crop": null,
+    "revision": "Historical rc3 scripted session",
+    "caption": "Full scalar Metal1 map. The bright upper finger is the current-carrying path; the dark branches carry negligible current in this passive experiment."
+  },
+  {
+    "file": "demo/06_layer_all.png",
+    "archive": "SA-008.zip",
+    "original_path": "SA-008/session/06_layer_all.png",
+    "source_sha256": "387e5e0cd3ce9832717626102528063bd178c1bae5107d14fe9502ab44d28863",
+    "sha256": "387e5e0cd3ce9832717626102528063bd178c1bae5107d14fe9502ab44d28863",
+    "crop": null,
+    "revision": "Historical rc3 scripted session",
+    "caption": "All-layer map for context; prefer a single conductor layer for directional vectors."
+  },
+  {
+    "file": "demo/13_metal3_geometry_baseline.png",
+    "archive": "SA-006_review.zip",
+    "original_path": "docs/SA-006/screenshots/13_metal3_geometry_baseline.png",
+    "source_sha256": "3e44d8fb1b9706e1e2ca91f44078d5e9ed05b338fe7333bc684dc9dc50e6f348",
+    "sha256": "3e44d8fb1b9706e1e2ca91f44078d5e9ed05b338fe7333bc684dc9dc50e6f348",
+    "crop": null,
+    "revision": "Historical SA-006 optimiser session",
+    "caption": "Baseline Metal3 routing geometry, before search."
+  },
+  {
+    "file": "demo/14_metal3_geometry_optimised.png",
+    "archive": "SA-006_review.zip",
+    "original_path": "docs/SA-006/screenshots/14_metal3_geometry_optimised.png",
+    "source_sha256": "79c2b6587ee29b69625fb787edd797d1b9061a56a0b5e1232aacbdda9491595e",
+    "sha256": "79c2b6587ee29b69625fb787edd797d1b9061a56a0b5e1232aacbdda9491595e",
+    "crop": null,
+    "revision": "Historical SA-006 optimiser session",
+    "caption": "Optimised Metal3 geometry: redistribution rather than additional metal area."
+  }
+]

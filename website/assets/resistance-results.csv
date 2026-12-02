@@ -1,0 +1,13 @@
+benchmark,layout,I_D_mA,mesh_um,R_ohm,scope,source_revision
+NG50,uniform,30,0.075,3.3438,directly evaluated,4d60c3b; see SA-007 errata
+NG50,manual taper,30,0.075,3.279135,directly evaluated,4d60c3b; see SA-007 errata
+NG50,R1,30,0.075,3.280816,directly evaluated,4d60c3b; see SA-007 errata
+NG200,uniform,120,0.075,1.167984,directly evaluated,4d60c3b; see SA-007 errata
+NG200,manual taper,120,0.075,1.110642,directly evaluated,4d60c3b; see SA-007 errata
+NG200,R1,120,0.075,1.108393,directly evaluated,4d60c3b; see SA-007 errata
+NG200,R2,120,0.075,1.106104,directly evaluated,4d60c3b; see SA-007 errata
+NG200,Elow2,120,0.075,1.105492,directly evaluated,4d60c3b; see SA-007 errata
+NG200,Eref2,120,0.075,1.110719,directly evaluated,4d60c3b; see SA-007 errata
+NG1000,uniform,600,0.15,0.7471627,coarse transfer study baseline,4d60c3b; see SA-007 errata
+NG1000,transferred R2,600,0.15,0.6443279,coarse transfer,4d60c3b; see SA-007 errata
+NG1000,transferred Elow2,600,0.15,0.6379831,coarse transfer,4d60c3b; see SA-007 errata

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Independent numerical references, matched-area experiments, uncertainty and the limits of the physical model." name="description"/><meta content="light" name="color-scheme"/><title>Validation &amp; Results | PEoC Extractor</title><link href="assets/style.css" rel="stylesheet"/></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="index.html"><span aria-hidden="true" class="logo">PE</span><span class="brand-text">PEoC Extractor</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="background.html">Background</a><a href="manual.html">Manual</a><a href="examples.html">Examples</a><a href="design-insights.html">Design Discussion</a><a aria-current="page" href="validation.html">Validation &amp; Results</a><a href="references.html">References</a></nav></div></header><section class="pagehead"><div class="wrap"><div class="eyebrow">PEoC Extractor / Validation &amp; Results</div><h1>Validation &amp; Results</h1><p>Independent numerical references, matched-area experiments, uncertainty and the limits of the physical model.</p></div></section><div class="wrap content"><aside aria-label="Page contents" class="toc"><strong>On this page</strong><a href="#evidence-levels">Evidence levels</a><a href="#independent-reference-solutions">Independent reference solutions</a><a href="#silicon-comparison">A real fabricated device: comparison with IHP measurements</a><a href="#optimisation-at-matched-metal-area-and-current">Optimisation at matched metal area and current</a><a href="#electromigration-feasibility-is-distinct-from-resistance">Electromigration: feasibility is distinct from resistance</a><a href="#scalability-and-transfer">Scalability and transfer</a><a href="#software-verification-and-release-history">Software verification and release history</a><a href="#known-limitations">Known limitations</a><a href="#reproducibility-records">Reproducibility records</a></aside><main id="main"><div class="note"><strong>How to read the evidence.</strong> Historical benchmark results were preserved at the revision that produced them; they were not recalculated for this website or for every later UI release. Internal identifiers SA-006 (optimisation experiments, tag <code>sa006-implementation</code>), SA-007 (independent verification) and SA-008 (consolidation) are archival references, not software features. The current rc5 candidate retains that earlier evidence but has its own targeted tests.</div><h2 id="evidence-levels">Evidence levels</h2>
+<p>The distinction between numerical verification and physical validation is central to this project. A reference solution or conservation check tests the implementation of the stated model; it does not establish accuracy on fabricated silicon. The following results were generated at different accepted revisions and are labelled accordingly. The scientific review did not rerun the entire local repository independently.</p>
+<div aria-label="Data table" class="tablewrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Status</th>
+<th scope="col">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numerically verified</td>
+<td>Comparison to analytical solutions, a separately implemented reference or documented convergence</td>
+</tr>
+<tr>
+<td>Supported within model</td>
+<td>Reproducible result under stated physical assumptions</td>
+</tr>
+<tr>
+<td>Proven within scope</td>
+<td>Mathematical proof subject to declared topology, model and limits</td>
+</tr>
+<tr>
+<td>Not established</td>
+<td>Insufficient physical or experimental evidence</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="independent-reference-solutions">Independent reference solutions</h2>
+<p>SA-007 implemented a separate vertex-centred finite-volume solver, with its own rasterisation, matrix assembly and post-processing. It shares the sheet/lumped-via model but not the production FEM assembly. At the finest studied mesh, relative resistance errors were:</p>
+<div aria-label="Data table" class="tablewrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Reference case</th>
+<th scope="col">Reference method</th>
+<th scope="col" style="text-align:right">Relative R error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rectangle</td>
+<td>Analytical <span class="math-nobreak"><img alt="RsL/W" class="tex-inline" data-tex="R_s\frac{L}{W}" src="assets/equations/inline-001.svg" style="width:2.725em;max-width:100%;height:auto;vertical-align:middle"/></span></td>
+<td style="text-align:right"><span class="math-nobreak"><img alt="1.9 × 10⁻¹²" class="tex-inline" data-tex="1.9 \times  10^{-12}" src="assets/equations/inline-extra-003.svg" style="width:5.668em;max-width:100%;height:auto;vertical-align:middle"/></span></td>
+</tr>
+<tr>
+<td>Annulus</td>
+<td>Analytical <span class="math-nobreak"><img alt="R_s" class="tex-inline" data-tex="R_{s}" src="assets/equations/inline-003.svg" style="width:1.520em;max-width:100%;height:auto;vertical-align:middle"/></span> ln(r₂/r₁)/(2π)</td>
+<td style="text-align:right">0.0693%</td>
+</tr>
+<tr>
+<td>Asymmetric constriction</td>
+<td>Independent FVM</td>
+<td style="text-align:right">0.1022%</td>
+</tr>
+<tr>
+<td>Series via network</td>
+<td>Analytical</td>
+<td style="text-align:right"><span class="math-nobreak"><img alt="1.7 × 10⁻¹³" class="tex-inline" data-tex="1.7 \times  10^{-13}" src="assets/equations/inline-extra-004.svg" style="width:5.668em;max-width:100%;height:auto;vertical-align:middle"/></span></td>
+</tr>
+<tr>
+<td>Five-via network</td>
+<td>Independent FVM</td>
+<td style="text-align:right"><span class="math-nobreak"><img alt="≈ 1.0 × 10⁻¹¹" class="tex-inline" data-tex="\approx  1.0 \times  10^{-11}" src="assets/equations/inline-extra-005.svg" style="width:6.825em;max-width:100%;height:auto;vertical-align:middle"/></span></td>
+</tr>
+<tr>
+<td>Two-dimensional via crowding</td>
+<td>Independent FVM</td>
+<td style="text-align:right">0.039%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The declared passive resistance target was 0.5%. Independent coupling checks used a separately assembled four-segment ngspice network at five fixed-voltage/current operating points. Relative resistance errors were <span class="math-nobreak"><img alt="≤1.5 × 10⁻¹⁴" class="tex-inline" data-tex="\leq 1.5 \times  10^{-14}" src="assets/equations/inline-extra-006.svg" style="width:6.825em;max-width:100%;height:auto;vertical-align:middle"/></span> for the coupled backend and <span class="math-nobreak"><img alt="≤7.0 × 10⁻¹⁰" class="tex-inline" data-tex="\leq 7.0 \times  10^{-10}" src="assets/equations/inline-extra-007.svg" style="width:6.825em;max-width:100%;height:auto;vertical-align:middle"/></span> for the partitioned backend. The reference shares the official PSP card and simulator; it verifies coupling, not the physical accuracy of PSP.</p>
+<p>Independent validation exposed two production defects: the consistent flux estimator could be inaccurate for partial cuts, and non-Manhattan terminal footprints could be under-represented without rejection. SA-008 corrected the estimator choice, improved meshing and introduced the footprint-conformity gate (0.5% relative symmetric difference plus topology checks). The corrected finest annulus resistance is 24.2503 mΩ against 24.2703 mΩ analytical (≈0.082%); the finest partial-cut error is ≈0.095%. The footprint tolerance is not a guarantee of resistance error. The earlier negative findings remain part of the scientific record.</p>
+<h2 id="silicon-comparison">A real fabricated device: comparison with IHP measurements</h2><p class="lede">How close is the layout-derived resistance to measured hardware? The closest defensible reference available in this project is a measured SG13G2 test transistor, not a commercial packaged power MOSFET of a different technology.</p><div class="note caution"><strong>Exploratory comparison — not silicon validation.</strong> The toolkit result is for the educational GDS <code class="file-ref">NMOS_NG1_W5_L013.gds</code>, not an extraction of the complete S542 measurement structure. The nominal W, L, finger count, technology and approximate temperature match, but access geometry, reference plane, process variation and the exact measured gate bias do not.</div><div class="grid two"><div class="tile"><span class="tag">Simulated educational layout</span><div class="metric">141.54 Ω</div><p>NG1, <span class="math-nobreak"><img alt="W = 5 µm" class="tex-inline" data-tex="W=5\,\mu\mathrm m" src="assets/equations/inline-007.svg" style="width:5.172em;max-width:100%;height:auto;vertical-align:middle"/></span>, <span class="math-nobreak"><img alt="L = 0.13 µm" class="tex-inline" data-tex="L=0.13\,\mu\mathrm m" src="assets/equations/inline-008.svg" style="width:6.131em;max-width:100%;height:auto;vertical-align:middle"/></span>, 1 finger; 100 mV drain bias, 1.2 V gate bias, body/source at 0 V, 27 °C, mos_tt, <span class="math-nobreak"><img alt="h = 0.15 µm" class="tex-inline" data-tex="h=0.15\,\mu\mathrm m" src="assets/equations/inline-009.svg" style="width:6.016em;max-width:100%;height:auto;vertical-align:middle"/></span>. Historical accepted extraction with explicit BEOL plus official PSP.</p></div><div class="tile"><span class="tag">Fabricated S542_1 · estimated at same bias</span><div class="metric">144.80 Ω</div><p><span class="math-nobreak"><img alt="W = 5 µm" class="tex-inline" data-tex="W=5\,\mu\mathrm m" src="assets/equations/inline-007.svg" style="width:5.172em;max-width:100%;height:auto;vertical-align:middle"/></span>, <span class="math-nobreak"><img alt="L = 0.13 µm" class="tex-inline" data-tex="L=0.13\,\mu\mathrm m" src="assets/equations/inline-008.svg" style="width:6.131em;max-width:100%;height:auto;vertical-align:middle"/></span>, NF = 1, 300 K, source and body at 0 V. Estimate from the two measured currents at 1.134 and 1.350 V gate bias; no direct 1.2 V measured point is available in the supplied excerpt.</p></div></div><figure><a href="assets/s542-comparison.svg"><img alt="Three measured S542 static resistance samples and interpolated estimate at 1.2 V, compared with simulated NG1 resistance" src="assets/s542-comparison.svg"/></a><figcaption><strong>Measured versus simulated.</strong> Measured points from the nine-sample IHP S542_1 excerpt; only the 100 mV drain-bias samples are plotted. The dashed segment is a guide through the estimate, not a full measured curve or PSP fit. <a href="assets/s542-comparison.csv">Download calculation data (CSV).</a></figcaption></figure><h3>Measured samples (100 mV drain bias)</h3><div class="tablewrap"><table><thead><tr><th scope="col">Gate voltage</th><th scope="col">Measured drain current</th><th scope="col">Static resistance</th></tr></thead><tbody><tr><td>0.918 V</td><td>0.42754 mA</td><td>233.90 Ω</td></tr><tr><td>1.134 V</td><td>0.64088 mA</td><td>156.04 Ω</td></tr><tr><td>1.350 V</td><td>0.80360 mA</td><td>124.44 Ω</td></tr></tbody></table></div><h3>Calculation and interpretation</h3><p>Linearly interpolating the measured <em>current</em> between 1.134 V and 1.350 V at <span class="math-nobreak"><img alt="VGS = 1.2 V" class="tex-inline" data-tex="V_{GS}=1.2\,\mathrm V" src="assets/equations/inline-002.svg" style="width:6.057em;max-width:100%;height:auto;vertical-align:middle"/></span> gives 0.69060 mA. The estimated static resistance is 0.1 V divided by this current, or 144.80 Ω. The simulated resistance is 141.54 Ω; the relative difference is <strong>-2.25%</strong> with the interpolated estimate as denominator. This number is an illustrative discrepancy, not an accuracy specification or uncertainty bound. A different interpolation or the exact full measured curve may change it.</p><div class="equation"><div class="equation-scroll"><img alt="Linear interpolation of measured drain current at fixed drain voltage." class="tex-display" data-tex="I_{\mathrm{est}}=I_a+\frac{V_{GS}-V_a}{V_b-V_a}(I_b-I_a)" src="assets/equations/eq-19.svg" style="width:283.43px;max-width:100%;height:auto"/></div></div><div class="equation"><div class="equation-scroll"><img alt="Signed relative discrepancy with the interpolated estimate as reference." class="tex-display" data-tex="\delta_R=100\frac{R_{\mathrm{sim}}-R_{\mathrm{est}}}{R_{\mathrm{est}}}\%" src="assets/equations/eq-20.svg" style="width:219.19px;max-width:100%;height:auto"/></div></div><h3>How the measured device maps to a GDS</h3><figure><a href="assets/11_nmos_K_vectors.png"><img alt="Actual historical KLayout image of the educational NG1 GDS with Metal2 current vectors" src="assets/11_nmos_K_vectors.png"/></a><figcaption><strong>Simulated layout.</strong> Actual historical rc3 current-vector export for the educational NG1 device. This is not a picture of the IHP S542 pad/test structure. Compare its four-terminal compact-model dimensions, not the access geometry, with the measured transistor.</figcaption></figure><p>The official test structure is <a href="https://github.com/IHP-GmbH/IHP-Open-PDK/blob/main/ihp-sg13g2/libs.doc/meas/MOS/test_structures/S540_S565.gds"><code class="file-ref">S540_S565.gds</code></a>; its <a href="https://github.com/IHP-GmbH/IHP-Open-PDK/blob/main/ihp-sg13g2/libs.doc/meas/MOS/test_structures/S540_565.pdf">pad-map document</a> identifies S542 drain pin 20, gate 1, source 2 and body 19. The measured <a href="https://github.com/IHP-GmbH/IHP-Open-PDK/blob/main/ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosXm1Y3/SG13_nmos~W05u0_L0u13_S542_1~dc_idvd~300K.mdm">IC-CAP MDM curve</a> records these nominal device dimensions and force/measure channels. Reproduction should use pinned PDK commit <code>5e6d592</code>. The source file SHA-256 recorded by SA-007 is <code class="hash">c7d864e98d768fb7f626bee9976d8dda97955b225495e15f9e061aa6cc79f8fd</code>.</p><p>The MDM declares no separate sense channels; pad access and possible measurement de-embedding are not sufficiently documented. The full official structure was not meshed (the pad stack has millions of vias). The official PSP card was itself extracted using related foundry test structures. Agreement cannot be considered an independent validation of the layout extraction algorithm. Contact/diffusion resistance is not explicitly included because the reference plane is unresolved; no resistance was fitted to the comparison.</p><p>SA-007 records the earlier compact-model-only audit at several sampled biases: PSP minus measured resistance ranged from +0.8 to −8.0 Ω for S542_1 and −5.8 to −7.7 Ω for the 10 µm S540_2 device. Those are historical observations, not the interpolated NG1 comparison above.</p><h3>Why not a commercial datasheet?</h3><p>A discrete power MOSFET's specified <span class="math-nobreak"><img alt="R_DS(on)" class="tex-inline" data-tex="R_{\mathrm{DS(on)}}" src="assets/equations/inline-004.svg" style="width:3.856em;max-width:100%;height:auto;vertical-align:middle"/></span> is tied to a particular die technology, gate voltage, current, junction temperature, package and reference terminals. Without the matching physical layout and device model, comparing absolute resistance values is not an accuracy test. The <a href="https://assets.nexperia.com/documents/application-note/AN11158.pdf">Nexperia datasheet-parameter guide</a> provides context for interpreting such specifications. The IHP measured-device reference is a closer comparison to the present low-voltage IC technology.</p><p><strong>Next experiment:</strong> extract the actual S542 layout with compatible reference planes, match measured biases and model geometry, use documented Kelvin force/sense measurements or de-embedding, compare across voltage, temperature and geometry, and quantify uncertainty without refitting the model. The present verdict remains <code>SILICON_VALIDATION_NOT_ESTABLISHED</code>.</p><p class="source-note">For the design interpretation of these numerical comparisons, see <a href="design-insights.html">Design Discussion</a>.</p><h2 id="optimisation-at-matched-metal-area-and-current">Optimisation at matched metal area and current</h2>
+<p>The main SA-006 campaign fixed the objective, geometry family and settings before the search. In this website, results labelled <strong>archived SA-006</strong> mean they are reproduced from that preserved evidence package rather than recomputed live for publication. It evaluated 263 distinct geometries and 526 fixed-current operating points. The uniform and manual taper baselines, all candidates and the final refined comparisons are defined in the SA-006 report and corrected by the SA-007 errata. All final selected NG50/NG200 layouts passed the specified device/routing DRC and LVS checks; chip density/fill requirements were excluded, so none is fabrication-ready.</p>
+<p><span class="math-nobreak"><img alt="V_GS = 1.2 V" class="tex-inline" data-tex="V_{GS}=1.2\,\mathrm{V}" src="assets/equations/inline-extra-001.svg" style="width:6.057em;max-width:100%;height:auto;vertical-align:middle"/></span>, <span class="math-nobreak"><img alt="V_BS = 0 " class="tex-inline" data-tex="V_{BS}=0" src="assets/equations/inline-extra-002.svg" style="width:4.202em;max-width:100%;height:auto;vertical-align:middle"/></span>, 27 °C, <code>mos_tt</code>, nominal BEOL profile, contact-row segmentation. Reference currents: 30 mA for NG50, 120 mA for NG200. Refined values at <span class="math-nobreak"><img alt="h = 0.075 µm" class="tex-inline" data-tex="h=0.075\,\mu\mathrm m" src="assets/equations/inline-010.svg" style="width:6.564em;max-width:100%;height:auto;vertical-align:middle"/></span>:</p>
+<div aria-label="Data table" class="tablewrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Layout</th>
+<th scope="col" style="text-align:right"><span class="math-nobreak"><img alt="R_DS(on)" class="tex-inline" data-tex="R_{\mathrm{DS(on)}}" src="assets/equations/inline-004.svg" style="width:3.856em;max-width:100%;height:auto;vertical-align:middle"/></span> (Ω)</th>
+<th scope="col" style="text-align:right">Improvement vs uniform</th>
+<th scope="col" style="text-align:right">Improvement vs manual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NG50 uniform</td>
+<td style="text-align:right">3.343800</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>NG50 manual taper</td>
+<td style="text-align:right">3.279135</td>
+<td style="text-align:right">1.93%</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>NG50 automatic R1</td>
+<td style="text-align:right">3.280816</td>
+<td style="text-align:right">1.88%</td>
+<td style="text-align:right">−0.051%</td>
+</tr>
+<tr>
+<td>NG200 uniform</td>
+<td style="text-align:right">1.167984</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>NG200 manual taper</td>
+<td style="text-align:right">1.110642</td>
+<td style="text-align:right">4.91%</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>NG200 R1</td>
+<td style="text-align:right">1.108393</td>
+<td style="text-align:right">5.10%</td>
+<td style="text-align:right">0.203%</td>
+</tr>
+<tr>
+<td>NG200 R2</td>
+<td style="text-align:right">1.106104</td>
+<td style="text-align:right">5.30%</td>
+<td style="text-align:right">0.409%</td>
+</tr>
+<tr>
+<td>NG200 Elow2</td>
+<td style="text-align:right">1.105492</td>
+<td style="text-align:right">5.35%</td>
+<td style="text-align:right">0.464%</td>
+</tr>
+<tr>
+<td>NG200 Eref2</td>
+<td style="text-align:right">1.110719</td>
+<td style="text-align:right">4.90%</td>
+<td style="text-align:right">−0.007%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Positive improvement means a reduction in resistance. R1 is header-only; R2 includes stripe extensions; Elow2 is the low-load feasible-search result, subsequently evaluated at 120 mA. Eref2 targets violation reduction at the reference load. The NG50 automatic result is a reproducible negative result relative to the manual taper. No universal superiority claim follows.</p>
+<figure><a aria-label="Open full-resolution figure" href="assets/F5_resistance_comparison.png"><img alt="Resistance reduction relative to uniform for NG50, NG200 and transferred NG1000 designs" loading="lazy" src="assets/F5_resistance_comparison.png"/></a><figcaption><strong>Figure 8.</strong> Archived SA-006 comparison. NG50/NG200 fine-mesh results and NG1000 coarse-mesh transfer are explicitly distinguished.</figcaption></figure>
+<h3>Numerical uncertainty</h3>
+<p>Three mesh levels (0.15, 0.1 and 0.075 µm) were used for finalists. The largest observed relative resistance change between the two finest levels was approximately 0.074%. The paired empirical uncertainty estimate combines changes in the <em>difference</em> between candidates, backend discrepancies, setpoint error and a geometry quantisation proxy. It is not a rigorous bound or confidence interval. Physical-model errors may not cancel between geometries.</p>
+<p>The exact gain-to-budget ratios for NG200 vs taper are 165× (R1), 504× (R2) and 439× (Elow2), after SA-007 errata. Four layouts at two currents were directly compared with a coupled reference; R1 and Eref2 use an empirical backend discrepancy estimate from the other cases, not a guaranteed bound. The improvement sign was stable on the studied meshes.</p>
+<h2 id="electromigration-feasibility-is-distinct-from-resistance">Electromigration: feasibility is distinct from resistance</h2>
+<p>At 15 mA, refined NG200 nominal maximum Metal3 utilisations are:</p>
+<div aria-label="Data table" class="tablewrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Design</th>
+<th scope="col" style="text-align:right">Utilisation</th>
+<th scope="col">Screening result in declared scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uniform</td>
+<td style="text-align:right">1.078</td>
+<td>FAIL</td>
+</tr>
+<tr>
+<td>Manual taper</td>
+<td style="text-align:right">0.969</td>
+<td>PASS in scope</td>
+</tr>
+<tr>
+<td>R1</td>
+<td style="text-align:right">0.964</td>
+<td>PASS in scope</td>
+</tr>
+<tr>
+<td>R2 / Elow2</td>
+<td style="text-align:right">0.769</td>
+<td>PASS in scope</td>
+</tr>
+<tr>
+<td>Eref2</td>
+<td style="text-align:right">0.660</td>
+<td>PASS in scope</td>
+</tr>
+</tbody>
+</table></div>
+<figure><a aria-label="Open full-resolution figure" href="assets/F6_em_screening_ng200.png"><img alt="EM screening comparisons at 15 mA and 120 mA with unity limit" loading="lazy" src="assets/F6_em_screening_ng200.png"/></a><figcaption><strong>Figure 9.</strong> NG200 scoped EM screening. At 120 mA the drain-side capacity proof establishes infeasibility for every allowed Metal3 shape; a lower resistance does not remove that constraint.</figcaption></figure>
+<p>The conservative Stage 2 drain-side cut capacity is 26.78 mA for NG50/NG200 and 26.87 mA for NG1000. The prescribed loads of 30, 120 and 600 mA exceed these capacities; even 75 mA exceeds NG1000's capacity. The bound is derived for this restricted layout family, not a full-stack transistor. The corrected production proof rejects unsupported topology and distinguishes <code>INFEASIBLE_PROVEN</code>, <code>NOT_DECIDED_BY_BOUND</code> and <code>UNSUPPORTED</code>.</p>
+<h3>Sensitivity</h3>
+<p>The four selected NG200 layouts were tested at nominal and 12 one-at-a-time perturbations at both currents, yielding 52 layout/scenario records and 104 operating points at <span class="math-nobreak"><img alt="h = 0.15 µm" class="tex-inline" data-tex="h=0.15\,\mu\mathrm m" src="assets/equations/inline-009.svg" style="width:6.016em;max-width:100%;height:auto;vertical-align:middle"/></span>. The variations include Metal3 sheet resistance, Via1/Via2 resistance, temperature (with and without the selected metal TC correction) and correlated MOS process corners. They are not a statistical yield study or combined worst-case analysis. R2's gain vs taper ranged about 0.188–0.555%; Elow2's 0.193–0.642%. At 15 mA Elow2 remained between 0.720 and 0.801 utilisation across the sampled conditions, while the taper exceeded unity in one. The 125 °C resistance cases still used the published reference EM limits, not a validated temperature-dependent lifetime rule.</p>
+<h2 id="scalability-and-transfer">Scalability and transfer</h2>
+<p>The SA-005 work introduced scalable sparse and partitioned backends and examined 10, 50, 200 and 1000 physical fingers. The SA-005 status record reports an NG1000 end-to-end comparison of 42 min / 4.6 GB for the coupled approach and 16 min / 5.5 GB for the partitioned approach, both yielding 0.683265 Ω. These are historical, machine-specific performance measurements, not guaranteed runtime or memory limits. The fixed-voltage scaling study must not be mixed with the fixed-current comparisons below.</p>
+<p>For the SA-006 transfer study, NG200 rules were mapped to NG1000 and solved at 600 mA using <span class="math-nobreak"><img alt="h = 0.15 µm" class="tex-inline" data-tex="h=0.15\,\mu\mathrm m" src="assets/equations/inline-009.svg" style="width:6.016em;max-width:100%;height:auto;vertical-align:middle"/></span>. The uniform R is 0.7471627 Ω, transferred R2 is 0.6443279 Ω and transferred Elow2 is 0.6379831 Ω. The latter saves about 109.18 mΩ, equivalent to approximately 39.3 mW of drain conduction power at that matched current. This is a coarse, unrefined transfer experiment, not evidence of global optimality or EM feasibility. No universal scaling law is established from three benchmark sizes.</p>
+<h2 id="software-verification-and-release-history">Software verification and release history</h2>
+<div aria-label="Data table" class="tablewrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Stage</th>
+<th scope="col">Scientific or engineering milestone</th>
+<th scope="col">Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SA-001</td>
+<td>Audit of model parameters, topology and baseline</td>
+<td>Reproducibility and model corrections</td>
+</tr>
+<tr>
+<td>SA-002</td>
+<td>Passive probes and sparse FEM</td>
+<td>308 regression tests</td>
+</tr>
+<tr>
+<td>SA-003</td>
+<td>Official PCell/LVS and PSP coupling</td>
+<td>353 tests</td>
+</tr>
+<tr>
+<td>SA-004</td>
+<td>Fields, EM and native 2.5D</td>
+<td>393 tests; physical segmentation limitation</td>
+</tr>
+<tr>
+<td>SA-005</td>
+<td>Large multifinger benchmarks and scalable backends</td>
+<td>419 tests</td>
+</tr>
+<tr>
+<td>SA-006</td>
+<td>Equal-area constrained shape search</td>
+<td>459 tests; frozen numerical comparisons</td>
+</tr>
+<tr>
+<td>SA-007</td>
+<td>Independent references and scientific errata</td>
+<td>49 focused tests; physical validation and segmentation not established</td>
+</tr>
+<tr>
+<td>SA-008</td>
+<td>Cross-section/footprint fixes, production capacity proof and GUI consolidation</td>
+<td>500 full regression tests on <code>38763aa</code> (not rc5)</td>
+</tr>
+<tr>
+<td>rc3–rc5</td>
+<td>Layout tracking, guided selection, vectors, background jobs and stability</td>
+<td>Developer-reported final rc5: 93 targeted tests, 0 failed/skipped</td>
+</tr>
+</tbody>
+</table></div>
+<p>For rc5 (<code>b8f73fc</code>), the final update reports 17/17 scripted continuous-session checks and agreement of R, field IDs, individual EM classifications, utilisations and bottleneck rankings in five in-process/worker cases. The PS_NG50 case includes 3,494 cross-sections, 575 vias and 65 arrays. Stability checks include 12 exports, 20 zoom operations, 8 layout switches and view closure. The immediate reopening regression succeeds 5/5 with its fix and 0/5 without it. These are developer-reported final records; the rc5 raw session and XML were not included in the publication source package. The 500-test suite was not rerun on rc4 or rc5. Scripted checks are not independent manual usability verification. The QPainter crash reproduced during rc4 development is not attributed to the earlier user crash reports.</p>
+<div class="development-note"><span class="dev-status">In development</span><h3>Verification of a second technology</h3><p>SA-009 is working on GF180MCU and user-defined passive profiles. No GF180 numerical verification results are claimed here. The present tables belong to the existing reference release and historical evidence. See <a href="manual.html#gf180-development">technology development status</a>.</p></div><h2 id="known-limitations">Known limitations</h2>
+<div class="note caution"><p><strong>Research use only.</strong> No result is established as physically validated on silicon. The open PDK and the project are not a production sign-off flow. Do not use the reported EM values as lifetime guarantees.</p></div>
+<div aria-label="Data table" class="tablewrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Limitation</th>
+<th scope="col">Consequence / next step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Silicon validation not established</td>
+<td>The available S540/S542 measurements have an incompatible or undocumented reference plane and insufficient de-embedding. Plan separate Kelvin structures with defined force/sense terminals.</td>
+</tr>
+<tr>
+<td>Contact/diffusion reference plane</td>
+<td>Explicit contact/diffusion resistance excluded; do not calibrate arbitrary resistance to measured discrepancies.</td>
+</tr>
+<tr>
+<td>Segmentation</td>
+<td>NG10 total R varied ≤0.27%, but Metal1 loss changed from 0 to ≈1.84 µW; k=7 to contacts increased loss by ≈105%. Local convergence is not demonstrated.</td>
+</tr>
+<tr>
+<td>EM coverage</td>
+<td>Contact EM is not modelled; unresolved checks remain unknown. Published DC reference limits are not lifetime predictions.</td>
+</tr>
+<tr>
+<td>Numerical fields</td>
+<td>Sharp-corner peaks are mesh-dependent; use section flux and regional averages. 2.5D is extrusion, not a volumetric solve.</td>
+</tr>
+<tr>
+<td>Physical scope</td>
+<td>Isothermal DC; no transient switching, parasitic L/C extraction, electrothermal feedback or 3D semiconductor fields.</td>
+</tr>
+<tr>
+<td>Technology and device support</td>
+<td>Verified SG13G2 numerical implementation; GF180MCU illustrative only; official LV NMOS only.</td>
+</tr>
+<tr>
+<td>Optimisation</td>
+<td>Fixed-area Metal3 PS_NG family, bounded pattern search; no arbitrary topology, full-stack optimisation or global optimum.</td>
+</tr>
+<tr>
+<td>Software and usability</td>
+<td>rc5 manual acceptance pending; large rendering can pause GUI; a same-bounds move/resize while already edited may escape stale detection. Explicitly save/re-extract after edits.</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>Windows reference environment only; standalone portability and redistribution licensing have not been independently audited.</td>
+</tr>
+<tr>
+<td>Research novelty</td>
+<td>Existing literature includes distributed interconnect modelling and layout optimisation; a reproducible case study is defensible, a priority/superiority claim is not.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="reproducibility-records">Reproducibility records</h2>
+<p>The public repository should retain the accepted reports and applicable errata at <code>docs/SA-006/REPORT.md</code>, <code>docs/SA-007/REPORT.md</code>, <code>docs/SA-007/SA-006_ERRATA.md</code>, <code>docs/SA-008/REPORT.md</code>, <code>docs/SA-008/ERRATA.md</code> and the final <code>docs/SA-008/RELEASE_CORRECTION.md</code>. The rc5 evidence is reported under <code>docs/SA-008/session_rc4/</code> (historical directory name). Full candidate caches and scratch directories were excluded from Git; retain the frozen scientific summaries and original layout provenance. Do not treat cached files absent from a checkout as already reproduced.</p>
+<p><a href="assets/resistance-results.csv">Download the curated result table (CSV)</a> for the numerical comparisons above. It is a transcription of the frozen reports, not a new simulation. <a href="assets/figure-provenance.json">Figure provenance</a> identifies the original records and hashes of the images shipped with this site.</p>
+</main></div><footer><div class="wrap"><div><strong>PEoC Extractor</strong><br/>academic prototype · v0.5.0rc5 · 2 Dec 2026<br/>Not silicon-validated · Not for sign-off</div><div><a href="references.html">References &amp; provenance</a> · <a href="validation.html#known-limitations">Limitations</a><br/>Developed in the context of the KU Leuven Power Electronics on Chip course.<br/>Not an official university or foundry product.</div></div></footer></body></html>

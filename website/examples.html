@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Editable study layouts and reproducible experiments, from a simple sheet to a thousand-finger transistor." name="description"/><meta content="light" name="color-scheme"/><title>Examples | PEoC Extractor</title><link href="assets/style.css" rel="stylesheet"/></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="index.html"><span aria-hidden="true" class="logo">PE</span><span class="brand-text">PEoC Extractor</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="background.html">Background</a><a href="manual.html">Manual</a><a aria-current="page" href="examples.html">Examples</a><a href="design-insights.html">Design Discussion</a><a href="validation.html">Validation &amp; Results</a><a href="references.html">References</a></nav></div></header><section class="pagehead"><div class="wrap"><div class="eyebrow">PEoC Extractor / Examples</div><h1>Examples</h1><p>Editable study layouts and reproducible experiments, from a simple sheet to a thousand-finger transistor.</p></div></section><div class="wrap content"><aside aria-label="Page contents" class="toc"><strong>On this page</strong><a href="#educational-layout-library">Educational layout library</a><a href="#passive-interconnect-widen-a-bus">Passive interconnect: widen a bus</a><a href="#nonlinear-nmos-identify-the-dominant-losses">Nonlinear NMOS: identify the dominant losses</a><a href="#power-switch-optimisation">Power-switch optimisation</a><a href="#measured-device-exercise">Measured-device exercise</a></aside><main id="main"><h2 id="educational-layout-library">Educational layout library</h2>
+<p>The repository preserves representative editable layouts, configuration files and generated analysis layouts at their original paths. These are isolated study cells, not fabrication-ready designs. Use copies for all geometry edits; keep provenance sidecars with generated candidates and revalidate them if changed.</p>
+<div aria-label="Data table" class="tablewrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Example family</th>
+<th scope="col">Repository path (relative to Examples/)</th>
+<th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Constructed sheets</td>
+<td><code>constructed_dev3/</code></td>
+<td>Analytic rectangle, trapezoid, triangle and connectivity fixtures</td>
+</tr>
+<tr>
+<td>Via/open/bypass</td>
+<td><code class="file-ref">constructed_dev3/source_no_vias.gds</code>, <code class="file-ref">source_three_vias.gds</code>, <code class="file-ref">metal_bypass.gds</code></td>
+<td>Diagnose topology and interlayer paths</td>
+</tr>
+<tr>
+<td>Passive drain bus</td>
+<td><code class="file-ref">sa002_demo/drain_bus_probes.gds</code></td>
+<td>Two-terminal metal resistance, fields and rulers</td>
+</tr>
+<tr>
+<td>Widened bus</td>
+<td><code class="file-ref">library/demo/drain_bus_probes_metal2_plus_0p1um.gds</code></td>
+<td>Effect of widening Metal2</td>
+</tr>
+<tr>
+<td>Single / multifinger NMOS</td>
+<td><code class="file-ref">sa003_nmos/NMOS_NG1_W5_L013.gds</code>, <code class="file-ref">NMOS_NG10_W5_L013.gds</code></td>
+<td>PSP coupling and field reconstruction</td>
+</tr>
+<tr>
+<td>Unsupported PMOS fixture</td>
+<td><code class="file-ref">sa003_nmos/NMOS_NG10_PLUS_PMOS.gds</code></td>
+<td>Demonstrate unsupported-device safeguards</td>
+</tr>
+<tr>
+<td>Power-switch layouts</td>
+<td><code class="file-ref">sa005_benchmarks/PS_NG10.gds</code>, <code class="file-ref">PS_NG50.gds</code>, <code class="file-ref">PS_NG200.gds</code>, <code class="file-ref">PS_NG1000.gds</code></td>
+<td>Scaling and constrained search</td>
+</tr>
+<tr>
+<td>Manual taper</td>
+<td><code class="file-ref">sa005_benchmarks/PS_NG50_TAPER.gds</code>, <code class="file-ref">PS_NG200_TAPER.gds</code></td>
+<td>Equal-area physics-informed comparator</td>
+</tr>
+<tr>
+<td>Automatic finalists</td>
+<td><code>sa006_results/</code></td>
+<td>R1, R2, Eref2, Elow2 layouts and JSON provenance</td>
+</tr>
+<tr>
+<td>Saved fields</td>
+<td><code>library/current_density/</code></td>
+<td>Shared-scale fields and native 2.5D scripts</td>
+</tr>
+<tr>
+<td>Configurations</td>
+<td><code>library/configs/</code></td>
+<td>Reproduce extraction and optimiser settings</td>
+</tr>
+</tbody>
+</table></div>
+<p>The full catalogue is <code>Examples/README.md</code>. The illustrative GF180MCU inverter is a workflow-only fixture; it is not evidence of GF180 semiconductor support. The old constructed NMOS with added vias is a historical debugging fixture, not a fabrication example. The reference PDK's measured test structures and PCell sources should remain under their original upstream licensing terms.</p>
+<h2 id="passive-interconnect-widen-a-bus">Passive interconnect: widen a bus</h2><div class="case-files"><strong>Files to open</strong><code class="file-ref">Examples/sa002_demo/drain_bus_probes.gds</code><code class="file-ref">Examples/library/demo/drain_bus_probes_metal2_plus_0p1um.gds</code></div>
+<div class="grid two"><div class="tile"><span class="tag">Original</span><div class="metric">8.171074 Ω</div><p>Metal2 bus to one Metal1 finger.</p></div><div class="tile"><span class="tag">Widened</span><div class="metric">8.116464 Ω</div><p>Metal2 widened by 0.1 µm on each side.</p></div></div>
+<p>At <span class="math-nobreak"><img alt="h = 0.1 µm" class="tex-inline" data-tex="h=0.1\,\mu\mathrm m" src="assets/equations/inline-013.svg" style="width:5.468em;max-width:100%;height:auto;vertical-align:middle"/></span> and <span class="math-nobreak"><img alt="I = 1 mA" class="tex-inline" data-tex="I=1\,\mathrm{mA}" src="assets/equations/inline-014.svg" style="width:4.714em;max-width:100%;height:auto;vertical-align:middle"/></span>, widening the bus reduces resistance by approximately 0.67%. Both examples use the same markers, conductor choices and physical excitation. The other Metal1 fingers do not carry the full terminal current in this passive experiment: only the selected A–B path is excited. An almost equipotential bus does not imply uniform current density.</p>
+<p>Try this exercise: inspect the <span class="math-nobreak"><img alt="|K|" class="tex-inline" data-tex="|\mathbf K|" src="assets/equations/inline-015.svg" style="width:1.816em;max-width:100%;height:auto;vertical-align:middle"/></span> maps on Metal1 and Metal2 separately; draw a complete cut across the current-carrying finger, then a partial cut. A complete cut away from a via landing should recover approximately 1 mA; the width-dependent Metal1 limit at the narrow 0.16 µm section is 0.36 mA, so this operating point fails EM screening (U ≈ 2.78). Repeat with a lower physical current. In a linear network, resistance should be unchanged but fields and losses should rescale.</p>
+<h2 id="nonlinear-nmos-identify-the-dominant-losses">Nonlinear NMOS: identify the dominant losses</h2>
+<p>Use <code class="file-ref">NMOS_NG1_W5_L013.gds</code>, <span class="math-nobreak"><img alt="W = 5 µm" class="tex-inline" data-tex="W=5\,\mu\mathrm m" src="assets/equations/inline-007.svg" style="width:5.172em;max-width:100%;height:auto;vertical-align:middle"/></span> and <span class="math-nobreak"><img alt="L = 0.13 µm" class="tex-inline" data-tex="L=0.13\,\mu\mathrm m" src="assets/equations/inline-008.svg" style="width:6.131em;max-width:100%;height:auto;vertical-align:middle"/></span>, <span class="math-nobreak"><img alt="V_GS = 1.2 V" class="tex-inline" data-tex="V_{GS}=1.2\,\mathrm{V}" src="assets/equations/inline-extra-001.svg" style="width:6.057em;max-width:100%;height:auto;vertical-align:middle"/></span>, <span class="math-nobreak"><img alt="V_DS = 0.1 V" class="tex-inline" data-tex="V_{DS}=0.1\,\mathrm{V}" src="assets/equations/inline-extra-008.svg" style="width:6.115em;max-width:100%;height:auto;vertical-align:middle"/></span>, <span class="math-nobreak"><img alt="V_BS = 0 " class="tex-inline" data-tex="V_{BS}=0" src="assets/equations/inline-extra-002.svg" style="width:4.202em;max-width:100%;height:auto;vertical-align:middle"/></span>, 27 °C, <code>mos_tt</code>, <span class="math-nobreak"><img alt="h = 0.15 µm" class="tex-inline" data-tex="h=0.15\,\mu\mathrm m" src="assets/equations/inline-009.svg" style="width:6.016em;max-width:100%;height:auto;vertical-align:middle"/></span> and contact-row segmentation. The reference result is 141.537 Ω at 706.5 µA.</p>
+<div class="tile"><strong>Equivalent loss contributions (rounded)</strong><div aria-label="97 percent device, 2.54 percent vias, 0.62 percent metal" role="img" style="height:24px;display:flex;margin:14px 0;border-radius:4px;overflow:hidden"><span style="width:96.84%;background:#356e8b"></span><span style="width:2.55%;background:#cf873d"></span><span style="width:.61%;background:#188e85"></span></div><p><strong>137.1 Ω</strong> devices · <strong>3.601 Ω</strong> vias · <strong>0.8705 Ω</strong> metals</p><p class="small"><span class="math-nobreak"><img alt="Pk/ID²" class="tex-inline" data-tex="P_k/I_D^2" src="assets/equations/inline-011.svg" style="width:3.287em;max-width:100%;height:auto;vertical-align:middle"/></span>, with rounded displayed values; the small gate/body power term must be included in the exact identity. This is not a measured series-resistor decomposition.</p></div>
+<figure><a aria-label="Open full-resolution figure" href="assets/11_nmos_K_vectors.png"><img alt="Single-finger NMOS routing with solved conventional-current arrows on Metal2" loading="lazy" src="assets/11_nmos_K_vectors.png"/></a><figcaption><strong>Figure 5.</strong> Actual historical rc3 current-vector export; all arrows derive from the field solution. The later rc5 sampling and GUI checks are reported separately.</figcaption></figure>
+<p>Study how the potential drops across the access network and how the loss split changes when the device is made wider. <code class="file-ref">NMOS_NG10_W5_L013.gds</code> gives a larger multifinger case and a native 2.5D view. Changing bias requires a new nonlinear solve, not scaling the previous MOS field.</p>
+<h2 id="power-switch-optimisation">Power-switch optimisation</h2><div class="case-files"><strong>Compare these three geometries</strong><code class="file-ref">Examples/sa005_benchmarks/PS_NG200.gds</code><code class="file-ref">Examples/sa005_benchmarks/PS_NG200_TAPER.gds</code><code class="file-ref">Examples/sa006_results/PS_NG200_Elow2.gds</code></div>
+<p>The supplied PS_NG layouts use arrays of the official ten-finger PCells with interdigitated Metal3 routing. The design is intentionally a thin-metal benchmark rather than an industrial full-stack power transistor. Compare the uniform header, the equal-area manual taper and the automatically modified header/comb.</p>
+<figure><a aria-label="Open full-resolution figure" href="assets/F4_metal3_geometry_uniform_manual_automated.png"><img alt="Three PS_NG200 Metal3 geometries: uniform, manual stepped taper and automated Elow2" loading="lazy" src="assets/F4_metal3_geometry_uniform_manual_automated.png"/></a><figcaption><strong>Figure 6.</strong> Actual layout renders of the NG200 comparison. The Metal3 area per net is held fixed within the grid tolerance; non-Metal3 geometry and vias are unchanged.</figcaption></figure>
+<p>Use the small NG50 workflow for a live demonstration, or open saved candidates and analysis layouts for immediate exploration. At 30 mA the historical eight-evaluation coarse demonstration gives 3.3415 → 3.2794 Ω. Both designs fail the EM reference limits; the high-current capacity proof is independent of the search's success. This is distinct from the final refined campaign at <span class="math-nobreak"><img alt="h = 0.075 µm" class="tex-inline" data-tex="h=0.075\,\mu\mathrm m" src="assets/equations/inline-010.svg" style="width:6.564em;max-width:100%;height:auto;vertical-align:middle"/></span>.</p>
+<figure><a aria-label="Open full-resolution figure" href="assets/14_compare_optimised.png"><img alt="Computed Metal3 arrows in an earlier optimised PS_NG50 geometry" loading="lazy" src="assets/14_compare_optimised.png"/></a><figcaption><strong>Figure 7.</strong> Earlier rc3 vector export for a small optimisation demonstration. Not rc5 visual evidence; used here to illustrate the physical current path.</figcaption></figure>
+<p>Open the refined NG200 <code>Elow2</code> result in <code>Examples/sa006_results/</code> to explore its geometry. At 120 mA, it reduces modelled R by 5.35% relative to uniform and 0.464% relative to the manual taper. It was found during the low-load EM-constrained search, then re-evaluated at the reference load. At 15 mA, the nominal Metal3 utilisation is 0.769 with scoped EM pass; at 120 mA, EM is infeasible throughout the declared design family. The 1000-finger result is a transferred shape study at coarse mesh, not a complete optimisation.</p>
+<h2 id="measured-device-exercise">Measured-device exercise</h2><p>Open the single-finger NMOS example and reproduce its 141.5 Ω result. Then inspect the <a href="validation.html#silicon-comparison">S542_1 measured-device comparison</a>. Calculate <span class="math-nobreak"><img alt="V/I" class="tex-inline" data-tex="V/I" src="assets/equations/inline-016.svg" style="width:2.096em;max-width:100%;height:auto;vertical-align:middle"/></span> from the measured points, interpolate current at 1.2 V, and identify why different access routing and reference planes prevent claiming silicon validation. Do not treat the official measured GDS as an extracted benchmark.</p></main></div><footer><div class="wrap"><div><strong>PEoC Extractor</strong><br/>academic prototype · v0.5.0rc5 · 2 Dec 2026<br/>Not silicon-validated · Not for sign-off</div><div><a href="references.html">References &amp; provenance</a> · <a href="validation.html#known-limitations">Limitations</a><br/>Developed in the context of the KU Leuven Power Electronics on Chip course.<br/>Not an official university or foundry product.</div></div></footer></body></html>

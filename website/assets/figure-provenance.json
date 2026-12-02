@@ -1,0 +1,53 @@
+{
+  "note": "Images copied byte-for-byte from the supplied archive. No new simulation. Publication subject to rights and provenance checks.",
+  "figures": {
+    "F4_metal3_geometry_uniform_manual_automated.png": {
+      "original_archive": "SA-008.zip",
+      "original_path": "SA-008/figures/F4_metal3_geometry_uniform_manual_automated.png",
+      "sha256": "d89387c2d2a2a1cfc6c12ba10b92d43e00c95a76028860af177b6a9a2aa8541b",
+      "scope": "earlier accepted presentation figure; see original caption"
+    },
+    "11_nmos_K_vectors.png": {
+      "original_archive": "SA-008.zip",
+      "original_path": "SA-008/session/11_nmos_K_vectors.png",
+      "sha256": "a578fa80a0caaadff69f2114b61b9b47ef7c3da3374f4931fae27af880d1f194",
+      "scope": "historical rc3 export"
+    },
+    "F2_current_density_uniform_vs_optimised.png": {
+      "original_archive": "SA-008.zip",
+      "original_path": "SA-008/figures/F2_current_density_uniform_vs_optimised.png",
+      "sha256": "41431baf799c7993947a49d3d89378cca3b1881fa7905f63c39eb1c2446af2c9",
+      "scope": "earlier accepted presentation figure; see original caption"
+    },
+    "F1_multifinger_layouts.png": {
+      "original_archive": "SA-008.zip",
+      "original_path": "SA-008/figures/F1_multifinger_layouts.png",
+      "sha256": "ca5464f1864a6f2b6574cb4c2680d32857754f553b91d7cd6e572806a672edcb",
+      "scope": "earlier accepted presentation figure; see original caption"
+    },
+    "14_compare_optimised.png": {
+      "original_archive": "SA-008.zip",
+      "original_path": "SA-008/session/14_compare_optimised.png",
+      "sha256": "c8d4cd7b96d0852725f6ad7233ed88ca74507b5e38364d9ea82547aac622dfaa",
+      "scope": "historical rc3 export"
+    },
+    "F3_native_2p5d.png": {
+      "original_archive": "SA-008.zip",
+      "original_path": "SA-008/figures/F3_native_2p5d.png",
+      "sha256": "7874d99d360cbd77aaf3a8bd0452c6540f3c5cb36b51ead496ee855bd693af52",
+      "scope": "earlier accepted presentation figure; see original caption"
+    },
+    "F5_resistance_comparison.png": {
+      "original_archive": "SA-008.zip",
+      "original_path": "SA-008/figures/F5_resistance_comparison.png",
+      "sha256": "d6fa5b24bf086897ce6a756377b4ad43fd5101b5ceb74dda03925fa570e68ca2",
+      "scope": "earlier accepted presentation figure; see original caption"
+    },
+    "F6_em_screening_ng200.png": {
+      "original_archive": "SA-008.zip",
+      "original_path": "SA-008/figures/F6_em_screening_ng200.png",
+      "sha256": "0d62f14ff045f64c13d6e715ce206e532423bb61316d064610a121ab0a8ba2fd",
+      "scope": "earlier accepted presentation figure; see original caption"
+    }
+  }
+}

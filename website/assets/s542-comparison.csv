@@ -1,0 +1,6 @@
+record,vgs_V,vds_V,id_A,r_ohm,note
+measured_excerpt,0.918,0.1,0.00042754,233.89624362632736,S542_1; 300 K; VBS=0
+measured_excerpt,1.134,0.1,0.00064088,156.03545125452504,S542_1; 300 K; VBS=0
+measured_excerpt,1.35,0.1,0.0008036,124.4400199104032,S542_1; 300 K; VBS=0
+linear_interpolation_of_measured_current,1.2,0.1,0.0006906,144.80162177816393,not a measured point
+toolkit_NG1_simulation,1.2,0.1,0.0007065275672148996,141.537294,different layout; 27 C; mos_tt; h=0.15 um; historical GUI result

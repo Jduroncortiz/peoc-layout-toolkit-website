@@ -1,0 +1,62 @@
+[
+  {
+    "file": "course/device-sections.svg",
+    "source": "HV Chip Technologies slides 8\u201310; 1 kV on chip slide 13",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "577a1a6675df3c0a73c9583c38511af81218f70fedb7da48ab070df74509d43c"
+  },
+  {
+    "file": "course/isolation.svg",
+    "source": "HV Chip Technologies slides 38\u201339",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "49daf7d386e7906e182c87b99008be5fd86f93ac371a607942e9bfffe1ba238f"
+  },
+  {
+    "file": "course/hv-routing.svg",
+    "source": "1 kV on chip slides 46\u201348",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "36bba64d6605ce76aeba8b8513ab91ebcd172193d1dd16075c723bbfa9e3942b"
+  },
+  {
+    "file": "course/buck-ccm.svg",
+    "source": "Use of WBG Technologies slides 10\u201312; Converter Topologies Part 1 slides 4\u20136",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "01f0b7c68366f9b7eecb290b40b6d5098ba5e6370330eb3b8c4daeb2dfef4c35"
+  },
+  {
+    "file": "course/llc-zvs.svg",
+    "source": "Converter Topologies Part 1 slides 33, 39, 44\u201346; Part 2 slides 3 and 27",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "d5a6f420eb79a2aaf84def8285e9f11ca4003cd3a0384038861f795527520883"
+  },
+  {
+    "file": "course/gate-loop.svg",
+    "source": "Use of WBG Technologies slides 35, 43; 1 kV on chip slides 21\u201323",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "54c92b5b8b84cfc77b87ac1951e4555d6e7a13d5915044d9f338b53652cc28f0"
+  },
+  {
+    "file": "course/capacitors.svg",
+    "source": "Chip Layout and Packaging slides 14\u201318",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "6f6f829bc6186b879ba31341668d3351517dd1e18ca9379729eac599f5eab835"
+  },
+  {
+    "file": "course/design-flow.svg",
+    "source": "Intermezzo: Analog Design Flow slides 37\u201338, 49\u201354",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "455180876d83421b96f8c5b81dbb16d76110b8d86805985a6f93b156f48eace4"
+  },
+  {
+    "file": "course/radiation.svg",
+    "source": "Electronics from CERN to Mars slides 20, 25",
+    "kind": "Original conceptual teaching diagram, not a course-slide reproduction",
+    "sha256": "8ea7627d3b0c1723d9f0eca783232bcbd48fb9ae9b0d33086cca14c158023195"
+  },
+  {
+    "file": "course/layout_NMOS_NG10_all_layers.png",
+    "source": "SA-008.zip / SA-008/figures/raw/layout_NMOS_NG10_all_layers.png; course connection Chip Layout and Packaging slides 12\u201313",
+    "kind": "Actual project render",
+    "sha256": "5c062b991b584011f0133ff4269af2205a8a570179291bafdf31ad6cada51a0e"
+  }
+]

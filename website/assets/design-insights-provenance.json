@@ -1,0 +1,35 @@
+{
+  "scaling": {
+    "source": "SA-005 STATUS.md, historical fixed-voltage scaling study",
+    "fingers": [
+      10,
+      1000
+    ],
+    "ideal_active_area_R_ohm_um2": 370.7,
+    "distributed_active_area_R_ohm_um2": [
+      418,
+      1845
+    ],
+    "note": "Rounded endpoints; no intermediate data asserted."
+  },
+  "ng200": {
+    "source": "SA-006 REPORT.md section 9, tag sa006-implementation 4d60c3b",
+    "current_mA": 120,
+    "VGS_V": 1.2,
+    "mesh_um": 0.075,
+    "R_ohm": [
+      1.167984,
+      1.110642,
+      1.105492
+    ],
+    "names": [
+      "uniform",
+      "manual taper",
+      "Elow2"
+    ]
+  },
+  "taper": {
+    "source": "Original conceptual diagram redrawn in v7",
+    "assumptions": "Equal length, mean width; six identical injected branch currents; linear width 1.8 to 0.2 times mean width; one shared exact staircase for prescribed discrete branch currents. Not an extracted field."
+  }
+}

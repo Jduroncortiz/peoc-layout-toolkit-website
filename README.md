@@ -1,5 +1,12 @@
 # PEoC Extractor — Academic website
 
+## Project links
+
+- [Academic website](https://jduroncortiz.github.io/peoc-layout-toolkit-website/)
+  — public documentation and scientific results.
+- [Software source repository](https://github.com/Jduroncortiz/peoc-layout-toolkit)
+  — private; access restricted to authorised collaborators.
+
 An academic prototype developed in the context of KU Leuven’s Power Electronics on Chip course. The site explains distributed resistance extraction, current-density analysis and constrained Metal3 optimisation in KLayout, including scientific limitations and an exploratory measured-device comparison.
 
 Open `website/index.html` locally. For GitHub Pages, configure the supplied workflow to deploy `website/`. The source repository and its historical development records remain private pending review; this repository contains documentation, not the software.
